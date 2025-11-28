@@ -9,3 +9,7 @@ Key features:
 - **Clean SwiftUI architecture:** components such as `HeaderView`, `TopContentView`, `CategoriesView` and `TabBarItemView` are separated into their own files, making the layout modular and easy to extend.
 
 This repository is intended solely as a UI demonstration for learning SwiftUI and vector graphics. It does not include networking, data persistence or production-ready logic.
+
+## Screenshot
+
+![App Screenshot](SUIHWTwelve/Screenshots/Screenshot.png)
