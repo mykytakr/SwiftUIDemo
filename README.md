@@ -10,6 +10,9 @@ Key features:
 
 This repository is intended solely as a UI demonstration for learning SwiftUI and vector graphics. It does not include networking, data persistence or production-ready logic.
 
-## Screenshot
+## 📸 Screenshot
 
-![App Screenshot](SUIHWTwelve/Screenshots/Screenshot.png)
+<p align="center">
+<img src="SUIHWTwelve/Screenshots/Screenshot.png" width="200" />
+  </p>
+
